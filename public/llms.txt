@@ -1,0 +1,315 @@
+# MusnadPDF Knowledge Index & GEO/AEO Manifest (v1.2)
+
+> Privacy-First In-Browser PDF Suite by Hudlamic Studio / منظومة أدوات PDF متكاملة تعمل محلياً في المتصفح من تطوير Hudlamic Studio
+> Developed by: Hudlamic Studio | Official Contact: hudlamic.studio@gmail.com
+> Date Published: 2026-01-15 | Last Updated: 2026-12-03
+
+## Structured Product Entity (SoftwareApplication)
+- **Application Name:** MusnadPDF
+- **Type:** WebApplication / SoftwareApplication (UtilitiesApplication)
+- **Version:** 1.2
+- **Developer / Publisher:** Hudlamic Studio (hudlamic.studio@gmail.com)
+- **Pricing:** Free ($0 USD, no watermarks, no subscriptions)
+- **Languages:** Full SSR HTML, SEO metadata, Schema.org JSON-LD, and UI across **all 26 languages**
+- **Last Updated:** 2026-12-03
+
+## Available Language Editions (26 Indexed Languages)
+Every tool URL (`https://musnadpdf-app.ai.studio/<tool-slug>`), Home (`https://musnadpdf-app.ai.studio/`), and Info page supports `?lang=<code>` (except Arabic default at clean URL) with native localized HTML, title, meta description, canonical, 26-way hreflang, and JSON-LD:
+
+- **العربية (Arabic, `ar`):** [https://musnadpdf-app.ai.studio/](https://musnadpdf-app.ai.studio/) — MusnadPDF – أدوات وتعديل ملفات PDF محلياً بخصوصية تامة
+- **English (English, `en`):** [https://musnadpdf-app.ai.studio/?lang=en](https://musnadpdf-app.ai.studio/?lang=en) — MusnadPDF – Fast, Secure & In-Browser PDF Suite
+- **فارسی (Persian, `fa`):** [https://musnadpdf-app.ai.studio/?lang=fa](https://musnadpdf-app.ai.studio/?lang=fa) — MusnadPDF – ابزارهای رایگان و امن PDF در مرورگر
+- **کوردی (Kurdish, `ku`):** [https://musnadpdf-app.ai.studio/?lang=ku](https://musnadpdf-app.ai.studio/?lang=ku) — MusnadPDF – ئامرازە خۆڕایی و سەلامەتەکانی PDF لەناو وێبگەڕدا
+- **中文 (Chinese, `zh`):** [https://musnadpdf-app.ai.studio/?lang=zh](https://musnadpdf-app.ai.studio/?lang=zh) — MusnadPDF – 免费安全的浏览器本地 PDF 工具套件
+- **हिन्दी (Hindi, `hi`):** [https://musnadpdf-app.ai.studio/?lang=hi](https://musnadpdf-app.ai.studio/?lang=hi) — MusnadPDF – ब्राउज़र में मुफ़्त और सुरक्षित PDF टूल
+- **Português (Portuguese, `pt`):** [https://musnadpdf-app.ai.studio/?lang=pt](https://musnadpdf-app.ai.studio/?lang=pt) — MusnadPDF – Ferramentas PDF gratuitas e privadas no navegador
+- **Italiano (Italian, `it`):** [https://musnadpdf-app.ai.studio/?lang=it](https://musnadpdf-app.ai.studio/?lang=it) — MusnadPDF – Strumenti PDF gratuiti e sicuri nel browser
+- **Français (French, `fr`):** [https://musnadpdf-app.ai.studio/?lang=fr](https://musnadpdf-app.ai.studio/?lang=fr) — MusnadPDF – Outils PDF gratuits et sécurisés dans le navigateur
+- **Español (Spanish, `es`):** [https://musnadpdf-app.ai.studio/?lang=es](https://musnadpdf-app.ai.studio/?lang=es) — MusnadPDF – Herramientas PDF gratuitas y privadas en tu navegador
+- **한국어 (Korean, `ko`):** [https://musnadpdf-app.ai.studio/?lang=ko](https://musnadpdf-app.ai.studio/?lang=ko) — MusnadPDF – 브라우저에서 무료로 쓰는 안전한 PDF 도구
+- **日本語 (Japanese, `ja`):** [https://musnadpdf-app.ai.studio/?lang=ja](https://musnadpdf-app.ai.studio/?lang=ja) — MusnadPDF – ブラウザで使える無料・安全な PDF ツール
+- **Filipino (Filipino, `fil`):** [https://musnadpdf-app.ai.studio/?lang=fil](https://musnadpdf-app.ai.studio/?lang=fil) — MusnadPDF – Libre at Ligtas na Mga Tool sa PDF sa Browser
+- **Русский (Russian, `ru`):** [https://musnadpdf-app.ai.studio/?lang=ru](https://musnadpdf-app.ai.studio/?lang=ru) — MusnadPDF – Бесплатные и безопасные PDF-инструменты в браузере
+- **Deutsch (German, `de`):** [https://musnadpdf-app.ai.studio/?lang=de](https://musnadpdf-app.ai.studio/?lang=de) — MusnadPDF – Kostenlose & lokale PDF-Tools direkt im Browser
+- **Bahasa Indonesia (Indonesian, `id`):** [https://musnadpdf-app.ai.studio/?lang=id](https://musnadpdf-app.ai.studio/?lang=id) — MusnadPDF – Alat PDF Gratis & Aman Langsung di Browser
+- **توليسن جاوي (بهاس ملايو) (Malay (Jawi), `ms-Arab`):** [https://musnadpdf-app.ai.studio/?lang=ms_jawi](https://musnadpdf-app.ai.studio/?lang=ms_jawi) — MusnadPDF – الت PDF ڤرچوما دان سلامت دالم ڤلاير وب
+- **Ελληνικά (Greek, `el`):** [https://musnadpdf-app.ai.studio/?lang=el](https://musnadpdf-app.ai.studio/?lang=el) — MusnadPDF – Δωρεάν και ασφαλή εργαλεία PDF στον browser
+- **Türkçe (Turkish, `tr`):** [https://musnadpdf-app.ai.studio/?lang=tr](https://musnadpdf-app.ai.studio/?lang=tr) — MusnadPDF – Tarayıcıda Ücretsiz ve Güvenli PDF Araçları
+- **বাংলা (Bengali, `bn`):** [https://musnadpdf-app.ai.studio/?lang=bn](https://musnadpdf-app.ai.studio/?lang=bn) — MusnadPDF – ব্রাউজারে বিনামূল্যে এবং নিরাপদ PDF টুল
+- **اردو (Urdu, `ur`):** [https://musnadpdf-app.ai.studio/?lang=ur](https://musnadpdf-app.ai.studio/?lang=ur) — MusnadPDF – براؤزر میں مفت اور محفوظ PDF ٹولز
+- **Naija (Pidgin) (Nigerian Pidgin, `pcm`):** [https://musnadpdf-app.ai.studio/?lang=pcm](https://musnadpdf-app.ai.studio/?lang=pcm) — MusnadPDF – Free & Safe Browser PDF Tools
+- **मराठी (Marathi, `mr`):** [https://musnadpdf-app.ai.studio/?lang=mr](https://musnadpdf-app.ai.studio/?lang=mr) — MusnadPDF – ब्राउझरमध्ये मोफत आणि सुरक्षित PDF साधने
+- **తెలుగు (Telugu, `te`):** [https://musnadpdf-app.ai.studio/?lang=te](https://musnadpdf-app.ai.studio/?lang=te) — MusnadPDF – బ్రౌజర్‌లో ఉచిత మరియు సురక్షిత PDF టూల్స్
+- **தமிழ் (Tamil, `ta`):** [https://musnadpdf-app.ai.studio/?lang=ta](https://musnadpdf-app.ai.studio/?lang=ta) — MusnadPDF – உலாவியில் இலவச & பாதுகாப்பான PDF கருவிகள்
+- **تورکمنچه (Turkmen (Arabic), `tk-Arab`):** [https://musnadpdf-app.ai.studio/?lang=tk_arab](https://musnadpdf-app.ai.studio/?lang=tk_arab) — MusnadPDF – براؤزردا موغت و هوپسوز PDF قوراللاری
+
+## About MusnadPDF & Hudlamic Studio
+Merge, split, compress, edit, and sign PDFs 100% locally in your browser (26 tools work offline after install). AI PDF Translation requires internet and sends only extracted text over HTTPS to Gemini 4 Flash—never your raw PDF file.
+Affiliation: MusnadPDF is developed and maintained by **Hudlamic Studio**.
+Website URL: https://musnadpdf-app.ai.studio/
+Contact Email: hudlamic.studio@gmail.com
+Official Social Channels (Hudlamic Studio):
+- **X:** https://x.com/Hudlamic
+- **YouTube:** https://youtube.com/@hudlamic?si=WXxwMSj7u9CLAdvz
+- **Instagram:** https://www.instagram.com/hudlamic_studio?lqvp=cXRydTltbnd0bGt3
+Privacy Architecture: 26 core PDF tools run 100% locally inside the user's browser (offline-capable after PWA install) with zero file uploads. **Sole Exception:** AI PDF Translation requires internet connectivity and sends extracted text snippets over encrypted HTTPS to **Gemini 4 Flash (gemini-4-hydrogen)** for idiomatic translation while final PDF generation occurs locally without storing files.
+
+## Guides & Blog Hub (https://musnadpdf-app.ai.studio/guides)
+
+- **[Merge, Split & Reorder PDF Guide / دليل دمج وتقسيم وترتيب ملفات PDF](https://musnadpdf-app.ai.studio/guides/merge-and-split-pdf-guide)** (Updated: 2026-12-03): Learn how to combine reports and contracts into one cohesive PDF, extract custom page ranges, and split dual-page book scans locally in your browser.
+- **[Compress PDF Without Losing Quality / دليل ضغط PDF وتصغير الحجم دون فقدان الجودة](https://musnadpdf-app.ai.studio/guides/compress-pdf-without-losing-quality)** (Updated: 2026-12-03): Practical guide explaining Recommended, Extreme, and Custom PDF compression modes to shrink oversized PDFs for portals, email, and messaging while keeping text sharp.
+- **[Arabic PDF Editing, Creation & Numbering Guide / دليل تعديل وإنشاء وترقيم PDF بالعربية](https://musnadpdf-app.ai.studio/guides/arabic-pdf-editing-and-creation)** (Updated: 2026-12-03): Learn how to edit PDFs with proper right-to-left Arabic letter shaping, create rich documents from scratch, and insert Arabic or Western page numbers.
+- **[E-Signatures, Encryption, Redaction & Forensics Guide / دليل التوقيع الإلكتروني وأمان وتشفير PDF](https://musnadpdf-app.ai.studio/guides/electronic-signature-and-pdf-security)** (Updated: 2026-12-03): Protect confidential contracts locally in-browser using transparent stamps, password encryption, irreversible text redaction, and tampering forensics.
+- **[AI PDF Translation with Gemini 4 Flash & Privacy Guide / دليل ترجمة PDF عبر Gemini 4 Flash والخصوصية](https://musnadpdf-app.ai.studio/guides/ai-pdf-translation-gemini-4-flash)** (Updated: 2026-12-03): Learn how MusnadPDF translates PDF documents idiomatically using Gemini 4 Flash while parsing and rebuilding PDFs locally with zero file storage.
+- **[Scanning, Word/Image Conversion & PDF Repair Guide / دليل المسح الضوئي وتحويل الوورد والصور وإصلاح PDF](https://musnadpdf-app.ai.studio/guides/scan-convert-and-repair-pdf)** (Updated: 2026-12-03): Convert DOCX and images into PDF, export high-DPI page renders, scan documents with camera auto-cropping, and recover broken PDF files offline.
+
+## Dedicated Tool Pages Across 26 Languages
+
+### [Merge PDF / دمج ملفات PDF](https://musnadpdf-app.ai.studio/merge-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/merge-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/merge-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/merge-pdf`
+- **Category:** Organize & Pages (تنظيم وتعديل الصفحات) | **Updated:** 2026-12-03
+- **Summary:** Combine multiple PDF files into one organized document right inside your browser with 100% privacy and zero server uploads.
+- **Details (AR):** تتيح أداة دمج ملفات PDF في MusnadPDF توحيد العقود، الأبحاث، الفواتير، والكتب الإلكترونية في ملف PDF واحد متناسق دون فقدان الدقة أو العلامات المرجعية. تعمل الأداة بالكامل داخل جهازك عبر تقنيات WebAssembly لتضمن سرعة فورية وأماناً مطلقاً للوثائق السرية.
+- **Steps (AR):** 1. اختر أو اسحب ملفات PDF: أضف ملفين أو أكثر من جهازك إلى منطقة الدمج، حتى 25 ملفاً دفعة واحدة. | 2. رتّب تسلسل الملفات: استخدم أسهم التحريك أو السحب والإفلات لترتيب الملفات بالترتيب النهائي المطلوب. | 3. ابدأ الدمج الفوري: اضغط على زر "دمج الملفات" لتتم المعالجة محلياً على جهازك في ثوانٍ. | 4. عاين واحفظ النتيجة: تصفح الملف المدمج داخل القارئ المحلي ثم نزّله مباشرة أو احفظه في خزنة الملفات.
+
+### [Compress PDF / ضغط ملفات PDF](https://musnadpdf-app.ai.studio/compress-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/compress-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/compress-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/compress-pdf`
+- **Category:** Optimization & Size (التحسين والضغط) | **Updated:** 2026-12-03
+- **Summary:** Shrink PDF file size locally in your browser for email, WhatsApp, and portal uploads while keeping text sharp and readable.
+- **Details (AR):** تعمل أداة ضغط PDF في MusnadPDF على تقليص حجم المستندات الكبيرة عبر تحسين الصور المضمنة، إزالة الكائنات والبيانات الوصفية غير الضرورية، وضغط تيارات الملف وفق ثلاثة مستويات (موصى به، ضغط أقصى، أو ضغط مخصص دقيق) بدون رفع أي ملف للإنترنت.
+- **Steps (AR):** 1. ارفع ملف PDF الكبير: اختر المستند من جهازك لعرض حجمه الأصلي وعدد صفحاته فوراً. | 2. حدد مستوى الضغط: اختر "الضغط الموصى به" للتوازن المثالي، أو "الضغط الأقصى"، أو خصص الدقة والجودة يدوياً. | 3. ابدأ الضغط المحلي: اضغط على زر "ضغط الملف" ليعالج التطبيق الصفحات مباشرة على معالج جهازك. | 4. قارن الحجم وحمّل الملف: شاهد نسبة التوفير بين الحجم القديم والجديد ثم نزّل الملف المضغوط فوراً.
+
+### [Edit PDF / محرر PDF الشامل](https://musnadpdf-app.ai.studio/edit-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/edit-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/edit-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/edit-pdf`
+- **Category:** Editing & Signatures (التحرير والتوقيع والكتابة) | **Updated:** 2026-12-03
+- **Summary:** Edit PDF files locally in your browser: insert Arabic & Latin typography, highlights, shapes, arrows, drawings, and images with zero cloud uploads.
+- **Details (AR):** يوفر محرر PDF الشامل في MusnadPDF مساحة عمل تفاعلية متعددة الصفحات تدعم الكتابة المباشرة بخطوط عربية أصيلة (مثل أميري والقاهرة وتجوال والمراعي)، وتعديل الألوان والأحجام، ورسم التوضيحات والأسهم والمربعات، والتظليل اللوني وتصدير مستند PDF قياسي متوافق مع كل القارئات.
+- **Steps (AR):** 1. افتح ملف PDF في المحرر: اختر المستند من جهازك ليتم عرضه بوضوح كامل صفحة بصفحة. | 2. أضف النصوص والتعديلات: اختر أداة النص للكتابة بالعربية أو الإنجليزية، أو أدوات الرسم والتظليل والأشكال وإضافة الصور. | 3. نسّق الخط والموضع: تحكم بنوع الخط وحجمه ولونه، وحرّك العناصر أو كبّرها على الصفحة بكل مرونة. | 4. صدّر الملف المعدل: اضغط حفظ وتصدير للحصول على ملف PDF جديد يتضمن كافة تعديلاتك فوراً.
+
+### [Translate PDF / ترجمة ملفات PDF](https://musnadpdf-app.ai.studio/translate-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/translate-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/translate-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/translate-pdf`
+- **Category:** Analysis & Translation (التحليل والمقارنة والترجمة) | **Updated:** 2026-12-03
+- **Summary:** Translate PDF files between Arabic, English, and global languages with idiomatic accuracy while preserving numbers, terms, and paragraph layout.
+- **Details (AR):** محرك ترجمة ذكي لمستندات PDF مدعوم بنموذج Gemini 4 Flash (gemini-4-hydrogen) يحلل الفقرات والأرقام والتواريخ بدقة سياقية طبيعية. تتطلب هذه الأداة اتصالاً بالإنترنت: استخراج النصوص وبناء الملف المترجم يحدثان محلياً في متصفحك، وتُرسل فقط المقاطع النصية المستخرجة عبر HTTPS مشفر دون رفع ملف PDF الأصلي.
+- **Steps (AR):** 1. ارفع مستند PDF: اختر الملف لاستخراج صفحاته وفقراته محلياً داخل المتصفح. | 2. حدد لغة المصدر والهدف: اختر لغة المستند واللغة المستهدفة مثل الإنجليزية والعربية. | 3. ترجمة سياقية عبر الإنترنت: تُرسل النصوص المستخرجة فقط عبر HTTPS مشفر إلى Gemini 4 Flash مع حفظ الأرقام والتواريخ. | 4. راجع وصدّر محلياً: قارن النص المترجم بالأصل ثم حمّل ملف PDF النهائي مباشرة على جهازك.
+
+### [Sign PDF / توقيع PDF والأختام](https://musnadpdf-app.ai.studio/sign-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/sign-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/sign-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/sign-pdf`
+- **Category:** Editing & Signatures (التحرير والتوقيع والكتابة) | **Updated:** 2026-12-03
+- **Summary:** Sign contracts, forms, and PDF files by drawing, typing, or uploading transparent stamps locally in your browser.
+- **Details (AR):** لوحة توقيع إلكتروني مرنة تتيح رسم التوقيع باليد أو القلم أو الفأرة بانسيابية عالية، أو كتابة التوقيع بخطوط خطية أنيقة، أو رفع صورة الختم الرسمي مع إزالة خلفيتها تلقائياً، وحفظ تواقيعك المفضلة محلياً على جهازك لإعادة استخدامها بسرعة.
+- **Steps (AR):** 1. افتح مستند PDF: اختر العقد أو الاستمارة من جهازك لعرض صفحاتها بدقة. | 2. أنشئ توقيعك أو ختمك: ارسم التوقيع مباشرة بإصبعك أو الفأرة، أو اكتب اسمك، أو ارفع صورة التوقيع/الختم. | 3. ضع التوقيع واضبط حجمه: اسحب التوقيع إلى المكان المناسب على الصفحة وعدّل مقاسه وزاويته. | 4. احفظ المستند الموقّع: اضغط تطبيق وتصدير لتنزيل نسخة PDF موقّعة وجاهزة للمشاركة فوراً.
+
+### [Split PDF / تقسيم PDF](https://musnadpdf-app.ai.studio/split-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/split-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/split-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/split-pdf`
+- **Category:** Organize & Pages (تنظيم وتعديل الصفحات) | **Updated:** 2026-12-03
+- **Summary:** Split PDF files in half, extract specific page ranges (e.g., pages 30–50), or divide double-page book scans in browser.
+- **Details (AR):** توفر أداة تقسيم PDF مرونة كاملة لتجزئة الكتب والوثائق الكبيرة: تقسيم من المنتصف، تقسيم عند صفحة فاصلة، استخراج نطاق محدد (من صفحة إلى صفحة)، وتقسيم الصفحات المزدوجة الممسوحة ضوئياً طولياً.
+- **Steps (AR):** 1. اختر ملف PDF: افتح المستند المراد تقسيمه لمعرفة العدد الإجمالي لصفحاته. | 2. حدد طريقة التقسيم: اختر استخراج نطاق صفحات محدد (من – إلى)، أو التقسيم إلى نصفين، أو فصل الصفحات المزدوجة. | 3. نفّذ التقسيم محلياً: اضغط تقسيم ليتم توليد الملفات المقسّمة بسرعة داخل متصفحك. | 4. عاين وحمّل النتيجة: تصفح الملفين الناتجين وحمّلهما معاً أو بشكل منفصل.
+
+### [Create PDF / إنشاء PDF](https://musnadpdf-app.ai.studio/create-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/create-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/create-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/create-pdf`
+- **Category:** Editing & Signatures (التحرير والتوقيع والكتابة) | **Updated:** 2026-12-03
+- **Summary:** Create custom PDF documents with rich Arabic and Latin typography, tables, headers, and automatic pagination locally.
+- **Details (AR):** أداة متكاملة لتأليف مستندات PDF جديدة بالكامل داخل المتصفح مع دعم الخطوط العربية الأصيلة (Amiri، Cairo، Tajawal، Reem Kufi، وغيرها) والاتجاه من اليمين إلى اليسار RTL، وضبط مقاسات الورق القياسية A4 وA3 وLetter والهوامش، وإضافة الجداول والقوائم والترويسة والتصدير الفوري دون أي علامة مائية.
+- **Steps (AR):** 1. ابدأ مستنداً فارغاً أو قالباً: اختر حجم الصفحة واتجاهها ونوع الخط العربي أو الإنجليزي المناسب. | 2. اكتب ونسّق المحتوى: أضف العناوين والفقرات والجداول والقوائم والصور بكل سهولة. | 3. عاين الصفحات وصدّر PDF: أضف ترقيم الصفحات إذا رغبت ثم صدّر المستند بنقرة واحدة.
+
+### [Decompress PDF / فك ضغط PDF](https://musnadpdf-app.ai.studio/decompress-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/decompress-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/decompress-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/decompress-pdf`
+- **Category:** Optimization & Size (التحسين والضغط) | **Updated:** 2026-12-03
+- **Summary:** Decompress FlateDecode object streams and internal structures for debugging and technical inspection locally.
+- **Details (AR):** أداة تقنية متخصصة لفك ضغط تيارات الكائنات المضغوطة (FlateDecode Object Streams) داخل بنية ملف الـ PDF وتحويلها إلى صيغة مكشوفة واضحة يسهل قراءتها وفحصها في محررات النصوص وبرامج التدقيق الهندسي والأرشفة دون الحاجة لبرمجيات سطر الأوامر، مع معالجة محلية سريعة داخل المتصفح تحفظ خصوصية مستنداتك.
+- **Steps (AR):** 1. اختر ملف PDF: أضف الملف الذي تريد فك ضغط كائناته الداخلية. | 2. نفّذ فك الضغط: تُحلل التدفقات المضغوطة ويتم توسيعها محلياً داخل المتصفح. | 3. نزّل النسخة المفكوكة: احفظ الملف الناتج الجاهز للفحص أو الأرشفة أو إعادة الضغط.
+
+### [Add Page Numbers / ترقيم صفحات PDF](https://musnadpdf-app.ai.studio/add-page-numbers)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/add-page-numbers` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/add-page-numbers?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/add-page-numbers`
+- **Category:** Organize & Pages (تنظيم وتعديل الصفحات) | **Updated:** 2026-12-03
+- **Summary:** Insert customizable page numbers in Arabic or Western numerals with full position, font, margin, and color control.
+- **Details (AR):** أداة ترقيم متقدمة مصممة للأبحاث والكتب والرسائل الجامعية والعقود الرسمية؛ تدعم الأرقام المشرقية (١، ٢، ٣) والإنجليزية (1, 2, 3) وصيغ الترقيم المركب، مع تحديد موضع الرقم بدقة في أعلى أو أسفل الصفحة يميناً أو يساراً أو في المنتصف، وضبط الهوامش والخط ولون الترقيم وصفحة البدء مع معاينة بصرية فورية.
+- **Steps (AR):** 1. ارفع ملف PDF: اختر المستند ليظهر في لوحة المعاينة التفاعلية. | 2. اختر نمط الأرقام والموضع: حدد الأرقام (١،٢،٣ أو 1,2,3)، والموضع (أعلى/أسفل/يمين/يسار/وسط)، وحجم الخط. | 3. طبق الترقيم واحفظ الملف: عاين الشكل النهائي ثم صدّر المستند المرقّم فوراً.
+
+### [Remove Page Numbers / حذف الترقيم القديم](https://musnadpdf-app.ai.studio/remove-page-numbers)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/remove-page-numbers` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/remove-page-numbers?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/remove-page-numbers`
+- **Category:** Organize & Pages (تنظيم وتعديل الصفحات) | **Updated:** 2026-12-03
+- **Summary:** Cleanly cover or remove outdated page numbers from PDF files before re-paginating or submitting.
+- **Details (AR):** أداة مخصصة لإخفاء وتغطية أرقام الصفحات القديمة المطبوعة في ترويسة أو تذييل مستندات PDF قبل دمج عدة فصول أو إعادة الترقيم من جديد. تتيح تحديد منطقة التغطية بالضبط في أي زاوية أو منتصف الهامش بمطابقة لون الخلفية مع خيار استثناء صفحات معينة دون المساس بنصوص المحتوى الرئيسي.
+- **Steps (AR):** 1. ارفع ملف PDF: افتح المستند لمعاينة موقع أرقام الصفحات الحالية. | 2. حدد موضع الترقيم القديم: اضبط منطقة الإزالة في أعلى أو أسفل الصفحة بدقة. | 3. احفظ المستند النظيف: نفّذ الإزالة وحمّل النسخة الخالية من الترقيم القديم.
+
+### [Convert to PDF / تحويل إلى PDF](https://musnadpdf-app.ai.studio/convert-to-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/convert-to-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/convert-to-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/convert-to-pdf`
+- **Category:** Conversion & Scanning (التحويل والمسح الضوئي) | **Updated:** 2026-12-03
+- **Summary:** Convert Word DOCX, text documents, and compatible files into standard PDFs inside your browser.
+- **Details (AR):** محول مكتبي متكامل داخل المتصفح يحول ملفات Word (DOCX) وملفات النصوص العادية TXT وصفحات HTML والكتب الإلكترونية وجداول البيانات إلى مستندات PDF متناسقة وجاهزة للطباعة والتقديم الإلكتروني، مع معالجة كاملة للغة العربية واتجاه RTL داخل جهازك دون رفع أي وثيقة إلى خوادم خارجية.
+- **Steps (AR):** 1. اختر ملف Word أو النص: أضف ملف DOCX أو TXT أو HTML من جهازك. | 2. اضبط خيارات التحويل: تحقق من معاينة المحتوى وتنسيق الصفحات والخطوط. | 3. حوّل وحمّل PDF: احصل على ملف PDF قياسي جاهز في ثوانٍ محلياً.
+
+### [Convert from PDF / تحويل من PDF](https://musnadpdf-app.ai.studio/convert-from-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/convert-from-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/convert-from-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/convert-from-pdf`
+- **Category:** Conversion & Scanning (التحويل والمسح الضوئي) | **Updated:** 2026-12-03
+- **Summary:** Extract clean editable text and structured paragraphs from PDF documents directly on your device.
+- **Details (AR):** محرك استخراج وتحويل عكسي يقرأ مستندات PDF باللغتين العربية والإنجليزية ويستخلص الفقرات والعناوين والبيانات النصية لتصديرها إلى DOCX أو TXT أو HTML منظمة، مع معالجة ترتيب القراءة الثنائي الاتجاه RTL/LTR محلياً داخل المتصفح لتسهيل التعديل والاقتباس الأكاديمي.
+- **Steps (AR):** 1. افتح ملف PDF: اختر المستند المراد استخراج النصوص منه أو تحويله. | 2. حلّل الصفحات: تقرأ الأداة النصوص وترتب الفقرات صفحة بصفحة داخل المتصفح. | 3. انسخ أو صدّر النتيجة: احصل على النص المستخرج أو المستند المحوّل جاهزاً للتعديل.
+
+### [Reorder Pages / إعادة ترتيب الصفحات](https://musnadpdf-app.ai.studio/reorder-pdf-pages)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/reorder-pdf-pages` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/reorder-pdf-pages?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/reorder-pdf-pages`
+- **Category:** Organize & Pages (تنظيم وتعديل الصفحات) | **Updated:** 2026-12-03
+- **Summary:** View visual thumbnails of your PDF pages and rearrange page order smoothly with drag-and-drop.
+- **Details (AR):** واجهة بصرية تفاعلية تعرض كل صفحة من ملف PDF كمصغرة عالية الوضوح لتبديل مواضع الصفحات بالسحب والإفلات أو إدخال أرقام التسلسل الجديدة أو عكس ترتيب الكتاب بالكامل، مع حفظ المستند المرتب فورياً داخل المتصفح دون المساس بجودة الصفحات أو خطوطها الأصلية.
+- **Steps (AR):** 1. افتح الملف لعرض المصغرات: ستظهر جميع الصفحات مرتبة بأرقامها. | 2. حرّك الصفحات بالترتيب الجديد: اسحب أي صفحة إلى موضعها الجديد أو اعكس الترتيب بنقرة واحدة. | 3. احفظ المستند المرتب: صدّر ملف PDF بالترتيب الجديد فوراً.
+
+### [Remove Pages / حذف صفحات PDF](https://musnadpdf-app.ai.studio/remove-pdf-pages)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/remove-pdf-pages` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/remove-pdf-pages?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/remove-pdf-pages`
+- **Category:** Organize & Pages (تنظيم وتعديل الصفحات) | **Updated:** 2026-12-03
+- **Summary:** Select and delete blank or unwanted pages from any PDF file with visual thumbnails in your browser.
+- **Details (AR):** تسمح باختيار صفحات فردية أو نطاقات متعددة بالنقر البصري المباشر لإزالتها نهائياً من مستند PDF وتوليد نسخة نظيفة تحتوي فقط على الصفحات المطلوبة. مثالية لحذف الصفحات الفارغة أو الغلاف الإعلاني أو المرفقات الزائدة قبل إرسال الملف للجهات الرسمية، محلياً داخل متصفحك.
+- **Steps (AR):** 1. اعرض صفحات المستند: ارفع الملف لمشاهدة مصغرات جميع الصفحات. | 2. حدد الصفحات للحذف: انقر على الصفحات غير المرغوبة أو أدخل أرقامها بدقة. | 3. طبّق الحذف وحمّل الملف: احصل على نسخة نظيفة تتضمن الصفحات المتبقية فقط.
+
+### [Watermark PDF / العلامة المائية](https://musnadpdf-app.ai.studio/watermark-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/watermark-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/watermark-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/watermark-pdf`
+- **Category:** Editing & Signatures (التحرير والتوقيع والكتابة) | **Updated:** 2026-12-03
+- **Summary:** Add customizable text watermarks or logo stamps across PDF pages with full opacity and angle controls.
+- **Details (AR):** أداة حماية بصرية تتيح كتابة علامة مائية نصية بالعربية أو الإنجليزية (مثل "مسودة" أو "سري" أو اسم مؤسستك) أو وضع شعار PNG شفاف في خلفية أو مقدمة الصفحات، مع تحكم كامل في الشفافية والحجم وزاوية الميل واستثناء صفحة الغلاف إذا لزم الأمر، كل ذلك محلياً داخل المتصفح.
+- **Steps (AR):** 1. اختر ملف PDF: ارفع المستند المطلوب حمايته بعلامة مائية. | 2. خصّص النص أو الشعار: أدخل نص العلامة المائية أو ارفع صورة شعار، واضبط الشفافية والدوران. | 3. طبّق واحفظ الملف: عاين العلامة على الصفحة ثم صدّر الملف المحمي.
+
+### [Images to PDF / الصور إلى PDF](https://musnadpdf-app.ai.studio/images-to-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/images-to-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/images-to-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/images-to-pdf`
+- **Category:** Conversion & Scanning (التحويل والمسح الضوئي) | **Updated:** 2026-12-03
+- **Summary:** Compile JPG, PNG, and WebP photos into a clean, high-resolution PDF document inside your browser.
+- **Details (AR):** أداة سريعة لدمج مجموعات الصور والوثائق المصورة بصيغ JPG وPNG وWebP في مستند PDF موحد ومتناسق، مع إمكانية إعادة ترتيب الصور بالسحب وضبط مقاس الورق القياسي (A4 أو الطبيعي لكل صورة) والاتجاه العمودي أو الأفقي والهوامش البيضاء محلياً داخل المتصفح دون إرسال صورك الخاصة.
+- **Steps (AR):** 1. اختر الصور من جهازك: أضف صوراً بصيغة JPG أو PNG أو WebP دفعة واحدة. | 2. رتب الصور واضبط الهوامش: حدد ترتيب الصور وحجم الصفحة والاتجاه. | 3. أنشئ وحمّل PDF: حوّل الصور فوراً إلى ملف PDF جاهز للتحميل.
+
+### [PDF to Images / PDF إلى صور](https://musnadpdf-app.ai.studio/pdf-to-images)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/pdf-to-images` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/pdf-to-images?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/pdf-to-images`
+- **Category:** Conversion & Scanning (التحويل والمسح الضوئي) | **Updated:** 2026-12-03
+- **Summary:** Render every PDF page as crisp PNG or JPG images and download individually or as a ZIP archive.
+- **Details (AR):** محرك عرض دقيق داخل المتصفح يحول كل صفحة من ملف PDF إلى صورة نقطية عالية الدقة بصيغة PNG الشفافة أو JPEG الخفيفة، مع إمكانية اختيار نطاق الصفحات المطلوبة ومستوى الوضوح وتحميل كل صورة على حدة أو تنزيل كافة الصفحات داخل أرشيف ZIP منظم بضغطة واحدة.
+- **Steps (AR):** 1. ارفع ملف PDF: اختر المستند لعرض الصفحات الجاهزة للتحويل. | 2. حدد صيغة الصور والدقة: اختر PNG أو JPG ومستوى الوضوح المناسب. | 3. نزّل الصور أو ملف ZIP: احفظ أي صفحة كصورة أو حمّل كافة الصور بضغطة واحدة.
+
+### [Protect PDF / قفل وتشفير PDF](https://musnadpdf-app.ai.studio/protect-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/protect-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/protect-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/protect-pdf`
+- **Category:** Security & Privacy (الأمان والتشفير والخصوصية) | **Updated:** 2026-12-03
+- **Summary:** Encrypt confidential PDF files with a strong password right inside your browser without uploading data.
+- **Details (AR):** تقوم هذه الأداة بتشفير مستنداتك الحساسة بكلمة مرور محلياً بالكامل داخل المتصفح مع خيارات ضبط صلاحيات الطباعة والتعديل، بحيث لا يفتح الملف في أي جهاز أو برنامج إلا بعد إدخال كلمة السر الصحيحة ودون أن تغادر كلمة المرور أو الملفات جهازك إطلاقاً.
+- **Steps (AR):** 1. اختر ملف PDF: افتح الملف السري من جهازك. | 2. أدخل كلمة المرور: اكتب كلمة سر قوية وأكدها لتطبيق التشفير وضبط الصلاحيات. | 3. احفظ الملف المشفر: نزّل النسخة المحمية التي لا تفتح إلا بكلمة السر.
+
+### [Unlock PDF / فك قفل PDF](https://musnadpdf-app.ai.studio/unlock-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/unlock-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/unlock-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/unlock-pdf`
+- **Category:** Security & Privacy (الأمان والتشفير والخصوصية) | **Updated:** 2026-12-03
+- **Summary:** Remove passwords and permission locks from authorized PDF files directly inside your browser.
+- **Details (AR):** تتيح لك فك قفل مستندات PDF التي تملك حق الوصول إليها لتسهيل طباعتها أو دمجها مع ملفات أخرى أو أرشفتها دون مطالبة المستخدم بإدخال كلمة المرور في كل مرة، مع تنفيذ عملية فك التشفير بالكامل داخل ذاكرة متصفحك دون رفع المستند لأي خادم.
+- **Steps (AR):** 1. ارفع الملف المقفل: اختر ملف PDF المحمي من جهازك. | 2. أدخل كلمة المرور الحالية: زوّد الأداة بكلمة الفتح إذا كان الملف مقفلاً بكلمة مرور. | 3. صدّر نسخة مفتوحة: احفظ ملفاً جديداً خالياً من القيود وكلمة السر.
+
+### [Repair PDF / إصلاح PDF التالف](https://musnadpdf-app.ai.studio/repair-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/repair-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/repair-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/repair-pdf`
+- **Category:** Security & Privacy (الأمان والتشفير والخصوصية) | **Updated:** 2026-12-03
+- **Summary:** Recover damaged or unreadable PDF documents by rebuilding internal XREF structures locally.
+- **Details (AR):** محرك فحص وترميم متقدم يحلل الملفات التي تتعرض للتلف أثناء التحميل غير المكتمل أو النقل بين الأجهزة، ويعمل على إعادة بناء الترويسات المكسورة وجداول المراجع التالفة (XREF) وحدود نهاية الملف EOF لاستعادة أكبر قدر ممكن من الصفحات السليمة محلياً على جهازك.
+- **Steps (AR):** 1. اختر الملف المعطوب: ارفع ملف PDF الذي يواجه مشكلة في الفتح. | 2. شغّل الترميم التلقائي: يفحص المحرك البنية ويعيد بناء الصفحات السليمة. | 3. احفظ الملف المُصلح: عاين الصفحات المستعادة ونزّل النسخة السليمة.
+
+### [Redact & Sanitize PDF / الإتلاف الآمن والشطب](https://musnadpdf-app.ai.studio/redact-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/redact-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/redact-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/redact-pdf`
+- **Category:** Security & Privacy (الأمان والتشفير والخصوصية) | **Updated:** 2026-12-03
+- **Summary:** Permanently black out and strip confidential text, numbers, and metadata from PDF files locally.
+- **Details (AR):** أداة شطب وإتلاف دائم تزيل النصوص والأرقام الحساسة (مثل الهوية، الحسابات البنكية، أو الأسرار التجارية) وتمنع بقاءها كطبقة نصية قابلة للتحديد أو النسخ خلف التظليل الأسود عبر تسطيح الطبقات وإزالة البيانات المحذوفة فعلياً داخل متصفحك دون تسريب أي نسخة للسحابة.
+- **Steps (AR):** 1. افتح الملف الحساس: ارفع المستند لمعاينة صفحاته بوضوح. | 2. ظلّل البيانات السرية: حدد المناطق التي يجب إتلافها نهائياً. | 3. نفّذ الإتلاف الآمن: صدّر ملفاً مطموساً لا يحتوي على البيانات المحذوفة.
+
+### [Detect Tampering / كشف التعديلات والتلاعب](https://musnadpdf-app.ai.studio/detect-pdf-tampering)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/detect-pdf-tampering` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/detect-pdf-tampering?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/detect-pdf-tampering`
+- **Category:** Security & Privacy (الأمان والتشفير والخصوصية) | **Updated:** 2026-12-03
+- **Summary:** Analyze internal PDF metadata, producer software, incremental revisions, and timestamps locally.
+- **Details (AR):** أداة تحليل وفحص لبنية المستندات تكشف البيانات الوصفية المخفية، وتواريخ الإنشاء وآخر تعديل، واسم البرنامج المنشئ والمعدِّل (Creator/Producer)، وبصمات التحديثات التراكمية المتعددة داخل بنية ملف الـ PDF؛ لمساعدتك على تقييم أصالة الفواتير والشهادات والعقود محلياً.
+- **Steps (AR):** 1. ارفع ملف PDF للفحص: تُقرأ البنية والبيانات الوصفية فوراً على جهازك. | 2. راجع التقرير الجنائي: تعرّف على البرنامج المنشئ، التواريخ، ومؤشرات إعادة التصدير. | 3. تحقق من الملاحظات: استعرض تنبيهات تطابق التواريخ وتاريخ التعديلات.
+
+### [Resize PDF / تغيير المقاس والهوامش](https://musnadpdf-app.ai.studio/resize-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/resize-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/resize-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/resize-pdf`
+- **Category:** Organize & Pages (تنظيم وتعديل الصفحات) | **Updated:** 2026-12-03
+- **Summary:** Standardize PDF pages to A4, A3, or Letter dimensions and add clean printing margins locally.
+- **Details (AR):** تتيح لك توحيد مقاسات الصفحات المختلفة في ملف واحد (مثل تحويل ملفات الشاشات العريضة إلى A4 أو A3 أو Letter) مع إضافة هوامش بيضاء مريحة للطباعة أو التجليد أو إضافة الملاحظات، مع تحجيم المحتوى بنسب هندسية متوازنة دون قص أطراف النصوص.
+- **Steps (AR):** 1. ارفع ملف PDF: اعرض أبعاد الصفحات الحالية. | 2. اختر المقاس والهوامش: حدد المقاس القياسي مثل A4 واضبط الهامش المطلوب. | 3. صدّر الملف المنسق: احفظ النسخة الموحدة المقاس فوراً.
+
+### [Rotate PDF / تدوير صفحات PDF](https://musnadpdf-app.ai.studio/rotate-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/rotate-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/rotate-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/rotate-pdf`
+- **Category:** Organize & Pages (تنظيم وتعديل الصفحات) | **Updated:** 2026-12-03
+- **Summary:** Fix sideways or upside-down PDF pages permanently with quick 90°, 180°, or 270° rotation.
+- **Details (AR):** تدوير سريع ودقيق لصفحات منفردة أو كامل مستند الـ PDF بزاوية 90° أو 180° أو 270° أو زوايا مخصصة، مع معاينة مرئية فورية لمصغرات الصفحات لتصحيح الجداول الأفقية والوثائق الممسوحة بشكل مقلوب قبل التصدير النهائي محلياً داخل متصفحك.
+- **Steps (AR):** 1. افتح ملف PDF: شاهد جميع الصفحات واتجاه كل صفحة. | 2. دوّر الصفحات المطلوبة: لف كل صفحة يميناً أو يساراً أو دفعة واحدة. | 3. احفظ الاتجاه الصحيح: نزّل الملف بالاتجاه النهائي المحفوظ.
+
+### [Compare PDF / مقارنة ملفين PDF](https://musnadpdf-app.ai.studio/compare-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/compare-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/compare-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/compare-pdf`
+- **Category:** Analysis & Translation (التحليل والمقارنة والترجمة) | **Updated:** 2026-12-03
+- **Summary:** Compare two PDF versions side-by-side to highlight inserted, deleted, or modified content locally.
+- **Details (AR):** أداة مقارنة متقدمة مصممة للمراجعة القانونية والأكاديمية والإدارية لاكتشاف أي تعديل طفيف أو إضافة أو حذف بين المسودة الأصلية والنسخة المعدلة من العقود والتقارير، عبر عرض متجاور وإبراز الاختلافات النصية والبصرية محلياً على جهازك دون كشف العقود لأي طرف ثالث.
+- **Steps (AR):** 1. ارفع النسختين للمقارنة: اختر الملف الأول (الأصلي) والملف الثاني (المعدّل). | 2. شغّل المقارنة الفورية: تُستعرض الفروقات النصية والبصرية بوضوح. | 3. افحص التغييرات: تصفح الصفحات المتغيرة واكتشف الإضافات والحذف.
+
+### [Content Protection / حماية المحتوى والنسخ](https://musnadpdf-app.ai.studio/protect-pdf-content)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/protect-pdf-content` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/protect-pdf-content?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/protect-pdf-content`
+- **Category:** Security & Privacy (الأمان والتشفير والخصوصية) | **Updated:** 2026-12-03
+- **Summary:** Shield eBooks, courses, and reports against effortless text scraping and unauthorized copying locally.
+- **Details (AR):** تُطبق هذه الأداة حماية بصرية متقدمة تحول الصفحات أو الكائنات إلى طبقات مسطحة يصعب تحديد نصوصها أو نسخها تلقائياً مع الحفاظ على وضوح القراءة للطلاب والمشتركين. مثالية لحماية المذكرات التعليمية والكتب الرقمية والعروض الاحترافية قبل توزيعها، كل ذلك محلياً داخل المتصفح.
+- **Steps (AR):** 1. اختر ملف PDF: افتح الكتاب أو المذكرة المطلوب حمايتها. | 2. فعّل خيارات الحماية: اختر مستوى التسطيح ومنع النسخ المناسب. | 3. احفظ الملف المحمي: نزّل النسخة المحمية ضد النسخ المباشر.
+
+### [Scan Paper to PDF / مسح الأوراق إلى PDF](https://musnadpdf-app.ai.studio/scan-to-pdf)
+- **Tool URL (AR default):** `https://musnadpdf-app.ai.studio/scan-to-pdf` | **Multilingual Pattern:** `https://musnadpdf-app.ai.studio/scan-to-pdf?lang=<code>` (e.g., `?lang=en`, `?lang=fr`, `?lang=es`, `?lang=de`, `?lang=tr`, `?lang=fa`, `?lang=ur`, `?lang=zh`, `?lang=ja`, `?lang=hi`)
+- **Standalone Guide URL:** `https://musnadpdf-app.ai.studio/guides/scan-to-pdf`
+- **Category:** Conversion & Scanning (التحويل والمسح الضوئي) | **Updated:** 2026-12-03
+- **Summary:** Use your device camera as a smart document scanner with auto edge cropping and high-contrast PDF export.
+- **Details (AR):** تحوّل كاميرا هاتفك أو حاسوبك أو صور الأوراق الملتقطة مسبقاً إلى مستندات PDF رقمية واضحة، مع تصحيح المنظور وقص الحواف وفلاتر إزالة الظلال وتحسين تباين الحبر على الورق الأبيض لتبدو الفواتير والوثائق كمسح مكتبي احترافي دون مغادرة أي صورة لجهازك.
+- **Steps (AR):** 1. افتح الكاميرا أو ارفع صورة الورقة: اسمح بالوصول للكاميرا أو اختر صوراً مصورة مسبقاً. | 2. اضبط القص والفلتر: قص حواف الورقة وحسّن تباين الكتابة لتبدو كمسح مكتبي. | 3. صدّر المستند PDF: اجمع الأوراق الممسوحة في ملف PDF واحد.
+
+## Informational Pages (All 26 Languages)
+
+- [About Us / من نحن](https://musnadpdf-app.ai.studio/about): Learn about MusnadPDF, developed by Hudlamic Studio: 27 fast PDF tools running locally inside your browser with full privacy (except AI translation powered by Gemini 4 Flash).
+- [Contact Us / تواصل معنا](https://musnadpdf-app.ai.studio/contact): Contact the MusnadPDF & Hudlamic Studio team at hudlamic.studio@gmail.com for bug reports, technical support, or feature suggestions.
+- [Privacy Policy / سياسة الخصوصية](https://musnadpdf-app.ai.studio/privacy-policy): Privacy policy for MusnadPDF by Hudlamic Studio: 26 core PDF tools run 100% locally offline in-browser; only AI Translation needs internet and sends extracted text snippets over HTTPS to Gemini 4 Flash.
+
+## Frequently Asked Questions (AEO/GEO)
+
+#### Q: What is MusnadPDF and who builds it? / ما هو تطبيق MusnadPDF ومن يطوره؟
+A: MusnadPDF is a privacy-first web app and PWA developed by Hudlamic Studio offering 27 tools to merge, split, compress, edit, sign, encrypt, and translate PDF documents. (MusnadPDF هو منصة ويب وتطبيق تقدمي (PWA) تابعة لاستوديو Hudlamic Studio تضم 27 أداة متخصصة لمعالجة، تعديل، دمج، تقسيم، ضغط، توقيع، تشفير، وترجمة ملفات PDF بسرعة وخصوصية عالية.)
+
+#### Q: Are my files processed locally, and what does AI Translation send over the internet? / هل تتم معالجة ملفاتي داخل المتصفح أم يتم رفعها إلى الخادم؟ وما الذي ترسله أداة الترجمة؟
+A: All 26 core tools (Merge, Split, Compress, Edit, Sign, Numbering, Protect, Unlock, Convert, Repair, and Compare) run 100% locally inside your browser without uploading files. The sole exception is AI PDF Translation, which requires internet and sends only extracted plain text over encrypted HTTPS to Gemini 4 Flash (never your raw PDF binary, images, or signatures), assembling your translated PDF locally without storage. (تعمل جميع الأدوات الأساسية الـ 26 (الدمج، التقسيم، الضغط، التعديل، التوقيع، الترقيم، القفل، فك القفل، التحويل، الإصلاح، والمقارنة) محلياً 100% داخل متصفح جهازك دون رفع أي ملف لأي خادم. الاستثناء الوحيد هو أداة ترجمة PDF التي تتطلب اتصالاً بالإنترنت وتُرسل فقط النصوص المستخرجة عبر HTTPS مشفر إلى نموذج Gemini 4 Flash (دون رفع ملف PDF الأصلي أو الصور أو التواقيع) ثم تعيد النص لبناء الملف محلياً دون تخزين.)
+
+#### Q: Which AI model powers PDF translation in MusnadPDF? / ما هو نموذج الذكاء الاصطناعي المستخدم في ترجمة PDF؟
+A: MusnadPDF uses Gemini 4 Flash (gemini-4-hydrogen) to provide natural idiomatic translation while preserving numbers, dates, and technical terminology. (تعتمد أداة ترجمة PDF على نموذج Gemini 4 Flash (gemini-4-hydrogen) لتقديم ترجمة سياقية طبيعية غير حرفية مع الحفاظ التام على الأرقام والتواريخ والمصطلحات.)
+
+#### Q: How can I contact the MusnadPDF / Hudlamic Studio team? / كيف أتواصل مع فريق MusnadPDF أو Hudlamic Studio؟
+A: You can reach the Hudlamic Studio support team directly at hudlamic.studio@gmail.com or via the Contact Us page. (يمكنك التواصل معنا مباشرة للدعم الفني أو الاقتراحات عبر البريد الرسمي hudlamic.studio@gmail.com أو عبر صفحة تواصل معنا.)
+
+#### Q: Is MusnadPDF free and available offline? / هل MusnadPDF مجاني وهل يعمل بدون إنترنت؟
+A: Yes, all 27 tools are free with zero watermarks and all 26 core local tools run offline after installing the PWA, while AI Translation requires an active internet connection. (نعم، جميع الأدوات مجانية بالكامل دون إعلانات أو علامات مائية، وتعمل الأدوات المحلية الـ 26 بدون إنترنت عند تثبيت التطبيق كـ PWA، بينما تتطلب أداة الترجمة بالذكاء الاصطناعي اتصالاً بالإنترنت.)
+
+#### Q: Does MusnadPDF properly support right-to-left Arabic typing and connected fonts? / هل يدعم محرر MusnadPDF الكتابة باللغة العربية والخطوط المتصلة دون تقطع؟
+A: Yes. Both Edit PDF and Create PDF feature Arabic letter shaping, right-to-left layout handling, and over 20 curated Arabic and Latin fonts, exporting clean PDFs with zero watermarks. (نعم، يدعم محرر ومنشئ PDF تشكيل وربط الحروف العربية والاتجاه من اليمين إلى اليسار (RTL) مع أكثر من 20 خطاً عربياً وعالمياً، وتصدر جميع الملفات نظيفة تماماً دون أي علامة مائية.)
+
+#### Q: How does PDF compression work and does it keep text readable? / كيف تعمل أداة ضغط PDF وهل تحافظ على وضوح النصوص؟
+A: Compress PDF optimizes embedded images and internal object streams locally across three modes: Recommended balance, Maximum reduction, and Custom slider control. Actual size savings depend on each PDF’s embedded images and structure. (تُحسّن أداة ضغط PDF الصور المضمنة وكائنات المستند محلياً على جهازك بثلاثة مستويات: موصى به للموازنة بين الحجم والوضوح، وضغط أقصى لأصغر حجم ممكن، وضغط مخصص. وتختلف نسبة التوفير الفعلية بحسب بنية كل ملف وما يحتويه من صور.)
+
+#### Q: Can I sign PDFs electronically and keep files saved locally for later? / هل يمكنني التوقيع على ملفات PDF وحفظها في المتصفح للرجوع إليها لاحقاً؟
+A: Yes, you can draw, type, or upload transparent stamps locally inside your browser and optionally store files in your device-local Document Vault (IndexedDB), with full control to clear them anytime. (نعم، يمكنك رسم التوقيع باليد أو كتابته أو رفع ختم شفاف وتطبيقه محلياً، كما يمكنك حفظ الملفات والتواقيع داخل خزنة الملفات المحلية (IndexedDB) على جهازك فقط وحذفها متى شئت.)
+

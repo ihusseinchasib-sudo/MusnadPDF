@@ -1,0 +1,6 @@
+{
+  "name": "MusnadPDF",
+  "description": "تطبيق متكامل وأنيق لمعالجة وإصلاح وتحرير ودمج وتقسيم ملفات PDF محلياً وبشكل آمن تماماً.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

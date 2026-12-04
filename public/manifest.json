@@ -1,0 +1,87 @@
+{
+  "id": "/",
+  "name": "MusnadPDF - أدوات معالجة ملفات PDF في المتصفح",
+  "short_name": "MusnadPDF",
+  "description": "26 أداة محلية لإدارة ودمج وتقسيم وتعديل PDF داخل المتصفح (تعمل بدون إنترنت بعد التثبيت)، مع أداة ترجمة بالذكاء الاصطناعي تتطلب إنترنت وتُرسل النصوص المستخرجة فقط دون رفع الملف الأصلي.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fafaf9",
+  "theme_color": "#556B2F",
+  "lang": "ar",
+  "dir": "rtl",
+  "prefer_related_applications": false,
+  "categories": [
+    "productivity",
+    "utilities",
+    "business"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "إنشاء مستند PDF",
+      "short_name": "إنشاء PDF",
+      "description": "محرر مستندات PDF متكامل وغني بالأدوات",
+      "url": "/create-pdf",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "تعديل ملف PDF",
+      "short_name": "تعديل PDF",
+      "description": "إضافة نصوص، أشكال وتوقيعات على الـ PDF",
+      "url": "/edit-pdf",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "دمج ملفات PDF",
+      "short_name": "دمج PDF",
+      "description": "دمج عدة ملفات في ملف واحد",
+      "url": "/merge-pdf",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "ضغط ملفات PDF",
+      "short_name": "ضغط PDF",
+      "description": "تقليل حجم الملف بجودة عالية",
+      "url": "/compress-pdf",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

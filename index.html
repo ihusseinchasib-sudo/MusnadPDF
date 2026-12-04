@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+    <title>MusnadPDF – أدوات وتعديل ملفات PDF محلياً بخصوصية تامة</title>
+    <meta name="description" content="ادمج، قسّم، اضغط، حرّر، وقّع وترجم ملفات PDF داخل متصفحك. 26 أداة تعمل محلياً (ودون إنترنت)، بينما تتطلب الترجمة اتصالاً لإرسال النصوص المستخرجة فقط إلى Gemini 4 Flash دون رفع ملفك – Hudlamic Studio." />
+    <link rel="canonical" href="https://musnadpdf-app.ai.studio/" />
+    <link rel="alternate" hreflang="ar" href="https://musnadpdf-app.ai.studio/" />
+    <link rel="alternate" hreflang="en" href="https://musnadpdf-app.ai.studio/?lang=en" />
+    <link rel="alternate" hreflang="x-default" href="https://musnadpdf-app.ai.studio/" />
+
+    <!-- Open Graph / WhatsApp / Telegram / Facebook / LinkedIn Rich Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MusnadPDF" />
+    <meta property="og:locale" content="ar_AR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:url" content="https://musnadpdf-app.ai.studio/" />
+    <meta property="og:title" content="MusnadPDF – محرر وأدوات ملفات PDF المتكاملة محلياً" />
+    <meta property="og:description" content="ادمج، قسّم، اضغط، حرّر، وقّع وترجم ملفات PDF داخل متصفحك. 26 أداة تعمل محلياً (ودون إنترنت)، بينما تتطلب الترجمة اتصالاً لإرسال النصوص المستخرجة فقط إلى Gemini 4 Flash دون رفع ملفك." />
+    <meta property="og:image" content="https://musnadpdf-app.ai.studio/og-image.jpg" />
+    <meta property="og:image:secure_url" content="https://musnadpdf-app.ai.studio/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="MusnadPDF – محرر وأدوات ملفات PDF المتكاملة محلياً" />
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MusnadPDF – محرر وأدوات ملفات PDF المتكاملة محلياً" />
+    <meta name="twitter:description" content="26 أداة PDF تعمل محلياً في متصفحك (ودون إنترنت بعد التثبيت)، بينما تتطلب أداة الترجمة اتصالاً بالإنترنت لإرسال النصوص المستخرجة فقط عبر HTTPS دون رفع ملفك الأصلي." />
+    <meta name="twitter:image" content="https://musnadpdf-app.ai.studio/og-image.jpg" />
+    <meta name="twitter:image:alt" content="MusnadPDF – محرر وأدوات ملفات PDF المتكاملة محلياً" />
+
+    <!-- PWA Meta & Links -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#556B2F" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="MusnadPDF" />
+    <meta name="keywords" content="MusnadPDF, مسند PDF, دمج pdf, تقسيم pdf, ضغط pdf, تعديل pdf, تحويل الى pdf, توقيع pdf, اصلاح pdf, ترجمة pdf بالذكاء الاصطناعي, ترقيم الصفحات, محرر pdf محلي" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+
+    <!-- Favicon & Small Brand Icons -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="shortcut icon" href="/favicon.png" />
+
+    <!-- Google Fonts: Comprehensive Arabic, Latin, Urdu & International Typography Ecosystem -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;700;800&family=Almarai:wght@400;700;800&family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@300;400;600;700;800;900&family=Changa:wght@400;600;700;800&family=EB+Garamond:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Katibeh&family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&family=Noto+Sans+Hebrew:wght@400;700&family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Sans+SC:wght@400;700&family=Playfair+Display:ital,wght@0,600;0,800;1,400&family=Reem+Kufi:wght@400;600;700&family=Scheherazade+New:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Instant Pre-render Theme Application to Prevent Flash of Light/Dark Theme -->
+    <script>
+      (function() {
+        try {
+          var savedTheme = localStorage.getItem('musnad_theme');
+          var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = savedTheme === 'dark' || (savedTheme !== 'light' && systemDark);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+            document.documentElement.style.backgroundColor = '#141410';
+            document.documentElement.style.color = '#f1f5f9';
+          } else {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.style.backgroundColor = '#f5f5f0';
+            document.documentElement.style.color = '#2d2d2d';
+          }
+        } catch (e) {}
+      })();
+
+      // Global reliable splash dismissal helper
+      window.__musnad_dismiss_splash = function() {
+        try {
+          var splash = document.getElementById('initial-boot-splash');
+          if (splash) {
+            splash.style.opacity = '0';
+            splash.style.pointerEvents = 'none';
+            setTimeout(function() {
+              if (splash && splash.parentNode) {
+                splash.parentNode.removeChild(splash);
+              }
+            }, 180);
+          }
+        } catch (e) {}
+      };
+
+      // Failsafe 1: Auto-dismiss splash quickly after 1000ms so it NEVER gets stuck
+      setTimeout(function() {
+        if (typeof window.__musnad_dismiss_splash === 'function') {
+          window.__musnad_dismiss_splash();
+        }
+      }, 1000);
+
+      // Failsafe 2: When user returns to tab after switching apps ("خرجت ثم عدت"), dismiss immediately
+      window.addEventListener('pageshow', function() {
+        if (typeof window.__musnad_dismiss_splash === 'function') {
+          window.__musnad_dismiss_splash();
+        }
+      });
+      document.addEventListener('visibilitychange', function() {
+        if (document.visibilityState === 'visible' && typeof window.__musnad_dismiss_splash === 'function') {
+          window.__musnad_dismiss_splash();
+        }
+      });
+    </script>
+    <style>
+      @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+  </head>
+  <body class="bg-stone-100 dark:bg-stone-900 text-stone-900 dark:text-stone-100 antialiased">
+    <div id="root">
+      <div id="initial-boot-splash" style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Cairo,sans-serif;z-index:9999;transition:opacity 0.2s ease;background-color:#141410;color:#f1f5f9;">
+        <img src="/logo.png" alt="MusnadPDF" style="width:76px;height:76px;object-fit:contain;display:block;margin-bottom:14px;filter:drop-shadow(0 0 10px rgba(255,255,255,0.22));" />
+        <div style="font-size:18px;font-weight:700;letter-spacing:0.5px;margin-bottom:6px;">MusnadPDF</div>
+        <div style="font-size:12px;opacity:0.7;margin-bottom:20px;">جاري تشغيل الأدوات المحلية...</div>
+        <div style="width:32px;height:32px;border:3px solid rgba(85,107,47,0.2);border-top-color:#556B2F;border-radius:50%;animation:spin 0.8s linear infinite;"></div>
+      </div>
+      <main id="musnad-route-seo-snapshot" lang="ar" dir="rtl" style="padding:24px;font-family:Cairo,sans-serif;max-width:960px;margin:0 auto;">
+        <h1>MusnadPDF – منظومة معالجة وتحرير ملفات PDF محلياً بخصوصية تامة</h1>
+        <p><strong>آخر تحديث:</strong> <time datetime="2026-12-03">2026-12-03</time> | <strong>المطور:</strong> Hudlamic Studio | <strong>الإصدار:</strong> 1.2 | <a href="/guides">الأدلة والشروحات (المدونة)</a></p>
+        <p>منظومة MusnadPDF من تطوير Hudlamic Studio توفر 27 أداة متكاملة ومجانية لدمج وتقسيم وضغط وتحرير وتوقيع وتشفير وإصلاح وترجمة ملفات PDF مباشرة داخل المتصفح بتقنيات WebAssembly ودعم أصيل للغة العربية.</p>
+        <p><a href="/guides">تصفح الأدلة والشروحات الكاملة</a> | <a href="/about">من نحن</a> | <a href="/contact">تواصل معنا</a> | <a href="/privacy-policy">سياسة الخصوصية</a></p>
+      </main>
+    </div>
+
+    <!-- No-Script Accessible Indexing Fallback -->
+    <noscript>
+      <div style="padding:24px;font-family:Cairo,sans-serif;background:#f5f5f0;color:#2d2d2d;direction:rtl;text-align:right;">
+        <h1>MusnadPDF – منظومة معالجة ملفات PDF محلياً (Hudlamic Studio)</h1>
+        <p><strong>آخر تحديث:</strong> <time datetime="2026-12-03">2026-12-03</time> | الإصدار 1.2</p>
+        <p>يتطلب تشغيل الأدوات التفاعلية تفعيل الجافاسكريبت. تصفح الأدوات والأدلة المستقلة مباشرة:</p>
+        <ul>
+          <li><a href="/guides">الأدلة والشروحات (مدونة MusnadPDF)</a></li>
+          <li><a href="/merge-pdf">دمج ملفات PDF</a> (<a href="/guides/merge-pdf">الشرح</a>)</li>
+          <li><a href="/compress-pdf">ضغط ملف PDF</a> (<a href="/guides/compress-pdf">الشرح</a>)</li>
+          <li><a href="/edit-pdf">محرر PDF الشامل</a> (<a href="/guides/edit-pdf">الشرح</a>)</li>
+          <li><a href="/translate-pdf">ترجمة مستندات PDF</a> (<a href="/guides/translate-pdf">الشرح</a>)</li>
+          <li><a href="/sign-pdf">التوقيع الرقمي والأختام</a> (<a href="/guides/sign-pdf">الشرح</a>)</li>
+          <li><a href="/split-pdf">تقسيم ملف PDF</a> (<a href="/guides/split-pdf">الشرح</a>)</li>
+          <li><a href="/create-pdf">إنشاء مستند جديد</a> (<a href="/guides/create-pdf">الشرح</a>)</li>
+          <li><a href="/repair-pdf">إصلاح الملفات التالفة</a> (<a href="/guides/repair-pdf">الشرح</a>)</li>
+        </ul>
+        <p><a href="/about">من نحن</a> | <a href="/contact">تواصل معنا</a> | <a href="/privacy-policy">سياسة الخصوصية</a> | <a href="/llms.txt">llms.txt</a> | <a href="/sitemap.xml">sitemap.xml</a></p>
+        <p><a href="https://x.com/Hudlamic" rel="noopener noreferrer">X</a> | <a href="https://youtube.com/@hudlamic?si=WXxwMSj7u9CLAdvz" rel="noopener noreferrer">YouTube</a> | <a href="https://www.instagram.com/hudlamic_studio?lqvp=cXRydTltbnd0bGt3" rel="noopener noreferrer">Instagram</a></p>
+      </div>
+    </noscript>
+
+    <!-- Schema.org JSON-LD for Google Sitelinks & AI Search Engines -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://musnadpdf-app.ai.studio/#organization",
+          "name": "Hudlamic Studio",
+          "url": "https://musnadpdf-app.ai.studio/about",
+          "email": "hudlamic.studio@gmail.com",
+          "sameAs": [
+            "https://x.com/Hudlamic",
+            "https://youtube.com/@hudlamic?si=WXxwMSj7u9CLAdvz",
+            "https://www.instagram.com/hudlamic_studio?lqvp=cXRydTltbnd0bGt3"
+          ],
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://musnadpdf-app.ai.studio/icon-512.png",
+            "width": 512,
+            "height": 512
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://musnadpdf-app.ai.studio/#website",
+          "name": "MusnadPDF",
+          "url": "https://musnadpdf-app.ai.studio/",
+          "inLanguage": ["ar", "en", "ur"],
+          "publisher": { "@id": "https://musnadpdf-app.ai.studio/#organization" },
+          "hasPart": [
+            { "@type": "WebPage", "name": "الأدلة والشروحات", "url": "https://musnadpdf-app.ai.studio/guides" },
+            { "@type": "WebPage", "name": "دمج ملفات PDF", "url": "https://musnadpdf-app.ai.studio/merge-pdf" },
+            { "@type": "WebPage", "name": "ضغط وتصغير PDF", "url": "https://musnadpdf-app.ai.studio/compress-pdf" },
+            { "@type": "WebPage", "name": "محرر PDF الشامل", "url": "https://musnadpdf-app.ai.studio/edit-pdf" },
+            { "@type": "WebPage", "name": "ترجمة مستندات PDF", "url": "https://musnadpdf-app.ai.studio/translate-pdf" },
+            { "@type": "WebPage", "name": "التوقيع الرقمي والأختام", "url": "https://musnadpdf-app.ai.studio/sign-pdf" },
+            { "@type": "WebPage", "name": "من نحن", "url": "https://musnadpdf-app.ai.studio/about" },
+            { "@type": "WebPage", "name": "تواصل معنا", "url": "https://musnadpdf-app.ai.studio/contact" },
+            { "@type": "WebPage", "name": "سياسة الخصوصية", "url": "https://musnadpdf-app.ai.studio/privacy-policy" }
+          ]
+        },
+        {
+          "@type": ["WebApplication", "SoftwareApplication"],
+          "@id": "https://musnadpdf-app.ai.studio/#software",
+          "name": "MusnadPDF",
+          "alternateName": ["مسند PDF", "Musnad PDF Suite", "Sanad PDF"],
+          "url": "https://musnadpdf-app.ai.studio/",
+          "softwareVersion": "1.2",
+          "datePublished": "2026-01-15",
+          "dateModified": "2026-12-03",
+          "isAccessibleForFree": true,
+          "applicationCategory": "UtilitiesApplication",
+          "applicationSubCategory": "PDF Editor & Document Processing Suite",
+          "operatingSystem": "Windows, macOS, Linux, Android, iOS, ChromeOS",
+          "browserRequirements": "Requires modern browser with WebAssembly and HTML5 support",
+          "description": "ادمج، قسّم، اضغط، حرّر، وقّع وترجم ملفات PDF مباشرة داخل متصفحك بسرعة فائقة. جميع الأدوات تعمل محلياً 100% على جهازك دون رفع الملفات (باستثناء أداة الترجمة الذكية عبر Gemini 4 Flash).",
+          "inLanguage": ["ar", "en", "ur"],
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://musnadpdf-app.ai.studio/og-image.jpg",
+            "width": 1200,
+            "height": 630
+          },
+          "screenshot": "https://musnadpdf-app.ai.studio/og-image.jpg",
+          "publisher": { "@id": "https://musnadpdf-app.ai.studio/#organization" },
+          "creator": { "@id": "https://musnadpdf-app.ai.studio/#organization" },
+          "isPartOf": { "@id": "https://musnadpdf-app.ai.studio/#website" },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://musnadpdf-app.ai.studio/"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
